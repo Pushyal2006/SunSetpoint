@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SunsetPoint | State Tourism</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero" id="hero">
+    <div class="hero-content">
+      <h1>Experience SunsetPoint</h1>
+      <p>
+        Discover golden coastlines, misty mountain trails, and vibrant local culture
+        across our breathtaking state, where every unforgettable sunset marks the
+        beginning of your next adventure.
+      </p>
+      <button type="button" class="cta-btn" id="openModal">Plan your trip</button>
+    </div>
+
+    <!-- Live Task 4 Demo Toggle: Gradient Overlay vs. Text-Shadow -->
+    <button type="button" class="mode-btn" id="modeToggle">
+      Mode: Gradient Overlay
+    </button>
+  </header>
+
+  <!-- Accessible Trip Planner Modal (Controlled by script.js) -->
+  <div class="modal" id="tripModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button type="button" class="close-btn" id="closeModal" aria-label="Close">&times;</button>
+      <h2 id="modalTitle">Plan Your SunsetPoint Trip</h2>
+      <form id="tripForm">
+        <label>
+          Destination
+          <select id="destination" required>
+            <option value="Golden Coastline">Golden Coastline</option>
+            <option value="Misty Mountain Trails">Misty Mountain Trails</option>
+            <option value="Heritage Cultural Village">Heritage Cultural Village</option>
+          </select>
+        </label>
+        <label>
+          Travel Date
+          <input type="date" id="travelDate" required />
+        </label>
+        <button type="submit" class="cta-btn submit-btn">Confirm Plan</button>
+      </form>
+      <p class="form-msg" id="formMsg" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
